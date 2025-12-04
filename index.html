@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RD Transportes EAS</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+     <div class="header-contenido">
+    <img src="imagenes/logs.jpeg" alt="Logo RD" class="logo" />
+    <h1 class="titulo-header">RD TRANSPORTES EAS</h1>
+  </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+
+        <li><a href="#contacto"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+
+        <li><a href="#reseñas"><i class="fa-solid fa-star"></i> Reseñas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- VIDEO PORTADA -->
+  <section class="video-portada" id="inicio">
+   <div class="video-portada">
+  <div class="video-contenedor">
+    <video src="videos/rd transportes.mp4" autoplay muted loop></video>
+  </div>
+</div>
+
+  </section>
+
+  <main>
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <h2>Contactos</h2>
+
+      <form action="https://formspree.io/f/xkgdbnly" method="post">
+        <fieldset>
+          <legend><i class="fa-solid fa-user"></i> Información Personal</legend>
+
+          <div class="campo">
+            <label for="nombre"><i class="fa-solid fa-id-card"></i> Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="campo">
+            <label for="email"><i class="fa-solid fa-envelope"></i> Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><i class="fa-solid fa-comment-dots"></i> Motivo y Mensaje</legend>
+
+          <div class="campo">
+            <label for="motivo"><i class="fa-solid fa-list"></i> Motivo:</label>
+            <select id="motivo" name="motivo" required>
+              <option value="">-- Seleccione una opción --</option>
+              <option value="consulta">Consulta</option>
+              <option value="soporte">Soporte</option>
+              <option value="otros">Otros</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje"><i class="fa-solid fa-pen-to-square"></i> Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+        </fieldset>
+
+        <div class="botones">
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+          <button type="reset"><i class="fa-solid fa-eraser"></i> Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    
+
+    <!-- MAPA -->
+    <section id="mapa" class="mapa">
+      <h2><i class="fas fa-map-marked-alt"></i> Ubicación</h2>
+
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3423.068419433167!2d-54.68971642482613!3d-25.496522677519472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f6854854dafacb%3A0xbbfc8f8dbeb2291e!2sRD%20Transportes%20E.A.S!5e1!3m2!1ses-419!2spy!4v1764330985019!5m2!1ses-419!2spy"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </section>
+
+
+    <!-- IMAGEN -->
+    <section id="imagenes" class="imagenes">
+      <img src="imagenes/Camión estacionado en superficie de concreto.png" alt="RD Transportes" />
+    </section>
+  
+      <!-- RESEÑAS -->
+    <section id="reseñas" class="reseñas">
+      <h2><i class="fa-solid fa-star"></i> Reseñas</h2>
+
+      <div class="reseñas--contenedor">
+        <article class="reseña--card">
+          <h4>Juan P.</h4>
+          <div class="estrellas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p>"Excelente servicio y calidad."</p>
+        </article>
+
+        <article class="reseña--card">
+          <h4>María L.</h4>
+          <div class="estrellas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Servicio eficiente y confiable, siempre cumplen con los tiempos de entrega."</p>
+        </article>
+
+        <article class="reseña--card">
+          <h4>Carlos G.</h4>
+          <div class="estrellas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+          </div>
+          <p>"Una empresa comprometida con la calidad y el buen servicio."</p>
+        </article>
+      </div>
+    </section>
+  <section class="info-contacto">
+      <h2>Información de Contacto</h2>
+      <hr>
+      <div class="info-grid">
+
+        <div class="columna">
+          <p><strong>Ciudad:</strong> Ciudad del Este</p>
+          <p><strong>Dirección:</strong> Km 8 1/2 Monday Ruta Internacional N°2</p>
+          <p><strong>Teléfono:</strong>595985700961 </p>
+          <p><strong>Celular:</strong>595987391285 </p>
+        </div>
+
+        <div class="columna">
+          <p><strong>Email:</strong>transporteseasrd@gmail.com</p>
+          <p><strong>Sitio web:</strong> www.rdtransportes-eas.com.py</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/595985700961" target="_blank" class="whatsapp-float">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <footer>
+    <p>&copy; RD TRANSPORTES EAS - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

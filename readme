@@ -1,0 +1,36 @@
+# RD Transportes EAS - Sitio Web Oficial
+
+Este es el sitio web oficial de **RD Transportes EAS**, una empresa dedicada al transporte de cargas con cobertura regional y nacional.  
+El proyecto está desarrollado utilizando **HTML, CSS y JavaScript**, con integración de servicios externos como **Formspree** para el formulario de contacto y Google Maps para mostrar la ubicación.
+
+---
+
+## 🚚 Acerca del Proyecto
+
+El sitio web incluye:
+
+- **Header fijo** con logo circular y menú alineado a la derecha.
+- **Video de presentación** en la portada, centrado y estilizado.
+- **Formulario de contacto funcional** usando Formspree.
+- **Mapa interactivo** con la ubicación de la empresa.
+- **Sección de reseñas** con diseño limpio y moderno.
+- **Sección de información de contacto** organizada en columnas.
+- **Botón flotante de WhatsApp** para contacto rápido.
+- **Footer** con derechos reservados.
+
+---
+
+## 🧩 Tecnologías Usadas
+
+- **HTML5**
+- **CSS3**
+- **JavaScript**
+- **Google Fonts** (Poppins)
+- **Font Awesome 6** (íconos)
+- **Formspree** para envío de formularios
+- **Google Maps Embed API**
+
+---
+
+## 📁 Estructura del Proyecto
+
